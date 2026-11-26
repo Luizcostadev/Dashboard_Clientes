@@ -1,0 +1,5 @@
+# Dados de clientes e artefatos gerados (contêm informações de clientes)
+data/*
+!data/.gitkeep
+dist/
+__pycache__/
